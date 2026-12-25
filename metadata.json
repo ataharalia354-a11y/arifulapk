@@ -1,0 +1,6 @@
+{
+  "name": "Ariful Academy",
+  "description": "Premium educational platform managed by Ariful Sir featuring student registration, education system selection, online exams, study materials, homework, attendance, messaging, and digital student ID cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
